@@ -1,0 +1,23 @@
+{
+  "name": "jds-structures",
+  "version": "1.0.0",
+  "description": "JDS Structures website",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smstoke/jds-structures.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/smstoke/jds-structures/issues"
+  },
+  "homepage": "https://github.com/smstoke/jds-structures#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  },
+  "private": true
+}

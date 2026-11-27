@@ -1,0 +1,144 @@
+---
+layout: layouts/base.njk
+title: "Get a Free Pole Barn Quote | JDS Structures"
+description: "Request a quote for a post frame shop, pole barn, lean-to or welding job in North Idaho. Call (208) 676-6738 or fill out the quote form."
+permalink: /contact/
+breadcrumbs: 
+  - { name: "Home", url: "/" }
+  - { name: "Contact", url: "/contact/" }
+---
+  <section class="page-hero">
+    <div class="wrap">
+      {% include "partials/breadcrumb.njk" %}
+      <p class="eyebrow">Contact &amp; quotes</p>
+      <h1 class="display">Get a free <span class="outline">pole barn</span> quote</h1>
+      <p>Call, email, or fill out the quote form below. The more you tell us about the building you want, the more accurate your quote will be.</p>
+    </div>
+  </section>
+
+  <section class="section" id="quote">
+    <div class="wrap contact-grid">
+      <aside class="contact-card" aria-label="Contact details">
+        <dl>
+          <div><dt>Call</dt><dd><a href="tel:{{ site.phoneE164 }}">{{ site.phone }}</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+          <div><dt>Shop</dt><dd>{% if site.showStreet %}{{ site.street }}<br>{% endif %}{{ site.locality }}, {{ site.region }}</dd></div>
+        </dl>
+        <p class="note">Prefer paper? <a href="/assets/img/quote-sheet.png" target="_blank" rel="noopener">Open the printable quote sheet</a> and email it back when it's filled in.</p>
+      </aside>
+
+      <form class="quote-form" action="{{ site.formAction }}" method="POST">
+        <input type="hidden" name="_subject" value="New quote request from jdsstructures.us">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="{{ '/thanks/' | absUrl(site.url) }}">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset>
+          <legend><span class="step">01</span> Your details</legend>
+          <div class="row">
+            <div class="field"><label for="first">First name <span class="req">*</span></label><input type="text" id="first" name="First name" autocomplete="given-name" required></div>
+            <div class="field"><label for="last">Last name <span class="req">*</span></label><input type="text" id="last" name="Last name" autocomplete="family-name" required></div>
+            <div class="field"><label for="email">Email <span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email" required></div>
+            <div class="field"><label for="phone">Phone <span class="req">*</span></label><input type="tel" id="phone" name="Phone" autocomplete="tel" required></div>
+            <div class="field"><label for="site">Build site location</label><input type="text" id="site" name="Build site" placeholder="Town or address"></div>
+            <div class="field">
+              <span class="group-label" id="g-type">What do you need? <span class="req">*</span></span>
+              <div class="choices" role="radiogroup" aria-labelledby="g-type">
+                <label class="choice"><input type="radio" name="Project type" value="Post frame building" checked required><span>Post frame building</span></label>
+                <label class="choice"><input type="radio" name="Project type" value="Welding / fabrication"><span>Welding</span></label>
+                <label class="choice"><input type="radio" name="Project type" value="Something else"><span>Other</span></label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="building-fields" style="display:grid;gap:44px">
+        <fieldset>
+          <legend><span class="step">02</span> Building size</legend>
+          <div class="field">
+            <span class="group-label">Desired shop size</span>
+            <div class="row three dims">
+              <div class="field unit"><label for="len">Length</label><input type="number" id="len" name="Shop length (ft)" min="0" inputmode="numeric"></div>
+              <div class="field unit"><label for="wid">Width</label><input type="number" id="wid" name="Shop width (ft)" min="0" inputmode="numeric"></div>
+              <div class="field unit"><label for="hgt">Height</label><input type="number" id="hgt" name="Shop height (ft)" min="0" inputmode="numeric"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">03</span> Lean-tos <span class="opt">Optional</span></legend>
+          <div class="card-choices" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))" role="radiogroup" aria-label="Lean-to style">
+            <label class="card-choice"><input type="radio" name="Lean-to style" value="No lean-to" checked><span class="body"><svg viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M30 92V42L66 16L102 42V92"/><path d="M4 92H134" stroke-width="2"/></svg><strong>No lean-to</strong><small>Main building only.</small></span></label>
+            <label class="card-choice"><input type="radio" name="Lean-to style" value="Continuous roof"><span class="body"><svg viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M10 92V42L46 16L126 73V92"/><path d="M82 42V92" stroke-dasharray="5 5" stroke-width="2.5"/><path d="M4 92H134" stroke-width="2"/></svg><strong>Continuous roof</strong><small>Roof line runs straight down from the main building.</small></span></label>
+            <label class="card-choice"><input type="radio" name="Lean-to style" value="Drop down"><span class="body"><svg viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M10 92V42L46 16L82 42V92"/><path d="M82 54L126 76V92"/><path d="M4 92H134" stroke-width="2"/></svg><strong>Drop down</strong><small>Lean-to roof starts lower on the side wall.</small></span></label>
+          </div>
+          <div class="row" style="margin-top:20px">
+            <div class="field unit"><label for="ll">Lean-to length</label><input type="number" id="ll" name="Lean-to length (ft)" min="0" inputmode="numeric"></div>
+            <div class="field unit"><label for="lw">Lean-to width</label><input type="number" id="lw" name="Lean-to width (ft)" min="0" inputmode="numeric"></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">04</span> Shop add-ons</legend>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-overhangs">
+            <span class="group-label" id="g-overhangs">Overhangs</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Overhangs" value="Whole building"><span>Whole building</span></label><label class="choice"><input type="radio" name="Overhangs" value="3 sides"><span>3 sides</span></label><label class="choice"><input type="radio" name="Overhangs" value="Front"><span>Front</span></label><label class="choice"><input type="radio" name="Overhangs" value="None"><span>None</span></label></div>
+          </div>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-wainscot">
+            <span class="group-label" id="g-wainscot">Wainscot</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Wainscot" value="Whole building"><span>Whole building</span></label><label class="choice"><input type="radio" name="Wainscot" value="3 sides"><span>3 sides</span></label><label class="choice"><input type="radio" name="Wainscot" value="Front"><span>Front</span></label><label class="choice"><input type="radio" name="Wainscot" value="None"><span>None</span></label></div>
+          </div>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-soffits">
+            <span class="group-label" id="g-soffits">Soffits in overhangs</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Soffits" value="Yes"><span>Yes</span></label><label class="choice"><input type="radio" name="Soffits" value="No"><span>No</span></label></div>
+          </div>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-girts">
+            <span class="group-label" id="g-girts">Girts</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Girts" value="Commercial"><span>Commercial</span></label><label class="choice"><input type="radio" name="Girts" value="Standard"><span>Standard</span></label></div>
+          </div>
+          <div class="option-row" style="align-items:start">
+            <span class="group-label" id="g-posts">Posts</span>
+            <div class="card-choices" role="radiogroup" aria-labelledby="g-posts">
+              <label class="card-choice"><input type="radio" name="Posts" value="Titan Timber"><span class="body"><strong>Titan Timber</strong><small>Stronger and straighter. Resists warping and twisting. Costs more.</small></span></label>
+              <label class="card-choice"><input type="radio" name="Posts" value="Pressure treated"><span class="body"><strong>Pressure treated</strong><small>More budget friendly and still stands the test of time.</small></span></label>
+            </div>
+          </div>
+          <div class="option-row">
+            <label class="group-label" for="pitch">Roof pitch</label>
+            <div class="field"><input type="text" id="pitch" name="Roof pitch" placeholder="4/12 is standard"><span class="hint">Leave blank for the standard 4/12 pitch.</span></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">05</span> Doors &amp; windows</legend>
+          <div class="row">
+            <div class="field"><label for="win">Windows</label><input type="text" id="win" name="Windows (size and quantity)" placeholder="e.g. 2 &times; 3'x3'"><span class="hint">Size and quantity.</span></div>
+            <div class="field"><label for="man">Man doors</label><input type="number" id="man" name="Man doors" min="0" inputmode="numeric" placeholder="How many?"></div>
+          </div>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-window-color">
+            <span class="group-label" id="g-window-color">Window color</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Window color" value="White"><span>White</span></label><label class="choice"><input type="radio" name="Window color" value="Black (extra)"><span>Black (extra)</span></label></div>
+          </div>
+          <div class="row" style="margin-top:20px;grid-template-columns:1fr">
+            <div class="field"><label for="roll">Roll-up doors</label><input type="text" id="roll" name="Roll-up doors (size and quantity)" placeholder="e.g. 2 &times; 12'x12', 1 &times; 10'x10'"><span class="hint">Write the quantity next to each size.</span></div>
+          </div>
+          <div class="option-row" role="radiogroup" aria-labelledby="g-roll-up-door-color">
+            <span class="group-label" id="g-roll-up-door-color">Roll-up door color</span>
+            <div class="choices"><label class="choice"><input type="radio" name="Roll-up door color" value="White"><span>White</span></label><label class="choice"><input type="radio" name="Roll-up door color" value="Black (extra)"><span>Black (extra)</span></label></div>
+          </div>
+          <p class="included" style="margin:24px 0 0"><strong>Included with every shop:</strong> 29 gauge Galvalume metal roofing and siding in stock colors, unless we agree on something else.</p>
+        </fieldset>
+        </div>
+
+        <fieldset>
+          <legend><span class="step step-last">06</span> Notes or questions</legend>
+          <div class="field"><label for="msg">Anything else we should know?</label><textarea id="msg" name="Notes" placeholder="Timeline, site conditions, colors, welding details..."></textarea></div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Send quote request <span class="arrow" aria-hidden="true">&rarr;</span></button>
+          <small>Fields marked * are required.</small>
+        </div>
+      </form>
+    </div>
+  </section>

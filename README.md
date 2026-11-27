@@ -1,26 +1,33 @@
 # JDS Structures website
 
-Plain HTML/CSS/JS rebuild of https://jdsstructures.us (post frame shops, pole barns and welding, Priest River, ID).
+Static site for JDS Structures (post frame shops, pole barns, lean-tos and welding, North Idaho),
+built with [Eleventy](https://www.11ty.dev/) and hosted on Namecheap.
 
-## Pages
-- `index.html`: home
-- `portfolio.html`: filterable project gallery with lightbox
-- `contact.html`: contact details + full quote request form (replaces the old image quote sheet)
-- `thanks.html`: shown after the form is submitted
-- `quote-sheet.html`: redirects old links to `contact.html#quote`
+## Work on it
+```bash
+npm install
+```
+```bash
+npm start
+```
+Opens a live-reloading preview at http://localhost:8080. `npm run build` writes the finished site to `_site/`.
 
-## Assets
-- `css/style.css`, `js/main.js`
-- `assets/img/projects/`: project photos pulled from the old site, resized to 1600px JPGs
-- `assets/img/quote-sheet.png`: printable quote sheet, linked from the contact page
-- `_mirror/`: raw HTML snapshot of the old site (reference only)
+## Layout
+- `src/_data/site.json`: business name, domain, phone, email, address, form endpoint. Change these in one place.
+- `src/_data/business.js`: the site-wide `GeneralContractor` JSON-LD block.
+- `src/_includes/layouts/base.njk`: the shared `<head>` (title, description, canonical, Open Graph, schema), header and footer.
+- `src/_includes/partials/`: header, footer, breadcrumb, analytics.
+- `src/*.njk`: pages. Front matter sets `title`, `description`, `breadcrumbs`, `heroImage`, `noindex`.
+- `src/assets/`: `css/site.css`, `js/main.js`, images (WebP).
+- `src/.htaccess`: HTTPS, clean URLs and 301s from the old site's URLs.
+- `src/sitemap.njk`, `src/robots.njk`: generated `sitemap.xml` and `robots.txt`.
+- `_mirror/`: raw HTML snapshot of the old site (reference only, not deployed).
+- `TODO-confirm.md`: facts waiting on Josh. Nothing on it is published as fact.
+
+## Deploy
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and uploads `_site/` to
+Namecheap over FTPS once the `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD` repository secrets are set.
 
 ## Quote form
-The form posts to [FormSubmit](https://formsubmit.co) at josh@jdsstructures.net. The first submission
-sends an activation email to that address; click the link once and later submissions arrive normally.
-
-## Preview locally
-```bash
-python3 -m http.server
-```
-then open http://localhost:8000
+Posts to [FormSubmit](https://formsubmit.co) at the address in `site.json`. The first submission sends an
+activation email; click it once and later submissions arrive normally. Don't rename form fields.

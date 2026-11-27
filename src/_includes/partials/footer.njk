@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="/assets/img/logo.png" alt="{{ site.name }}" width="640" height="393" loading="lazy">
+        <p>Post frame shops, pole barns, lean-tos and welding across Bonner and Kootenai counties in North Idaho. Based in Priest River.</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Get in touch</h2>
+        <ul>
+          <li><a href="tel:{{ site.phoneE164 }}">{{ site.phone }}</a></li>
+          <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li>{% if site.showStreet %}{{ site.street }}, {% endif %}{{ site.locality }}, {{ site.region }}</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Explore</h2>
+        <ul>
+          <li><a href="/portfolio/">Portfolio</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/contact/#quote">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">&copy; {{ site.year }} {{ site.name }} &middot; Priest River, ID &middot; {{ site.phone }}</p>
+  </div>
+</footer>
