@@ -251,11 +251,6 @@ a.project .tag { display: block; margin-top: 18px; }
 @media (min-width: 861px) { .gallery .project.wide { grid-column: span 2; } .gallery .project.wide img { aspect-ratio: auto; height: 100%; max-height: none; } .gallery .project.wide .frame { aspect-ratio: auto; } }
 @media (min-width: 861px) { .gallery .project.wide img { aspect-ratio: 8/3; } }
 
-/* breadcrumb (page heroes) */
-.breadcrumb ol { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-dark); }
-.breadcrumb li + li::before { content: "/"; margin-right: 6px; color: var(--line-dark); }
-.breadcrumb a { color: var(--white); text-decoration: none; }
-.breadcrumb a:hover { color: var(--brass); }
 .site-footer .footer-h { font-family: var(--body); }
 
 /* ---------- Phase 2: service pages ---------- */
