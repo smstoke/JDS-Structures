@@ -35,6 +35,34 @@ For each photo, confirm the **town, size and options** so captions and alt text 
 | weld-steel-fab | Tube steel fabrication | | | |
 | porch-railing | Porch railing install (filed under Welding as a guess) | | | |
 
+## Placeholders on the live pages (Phase 2)
+Each shows on the page as a yellow **[CONFIRM WITH JOSH: …]** marker, and `npm run build` lists them all.
+Answer these, then replace the `{% confirm %}` tag in the page file with real copy.
+
+**/pole-barns-post-frame-shops/** (`src/pole-barns-post-frame-shops.njk`)
+- [ ] Which building types he builds: equipment shops, RV/boat storage, hobby shops, garages, ag buildings
+- [ ] Typical time from signed quote to finished building; how far out the schedule is booked
+- [ ] Does JDS pull permits, or the owner?
+- [ ] Price ranges by size he's OK publishing (also feeds the Phase 4 cost guide)
+
+**/lean-tos/** (`src/lean-tos.njk`)
+- [ ] Adds lean-tos to existing buildings? Partly or fully enclosed lean-tos?
+- [ ] Which style for tall RV clearance; typical and maximum lean-to widths
+- [ ] Lean-tos on both sides or on the ends?
+- [ ] Lean-to roofing matches the main building by default?
+
+**/welding-fabrication/** (`src/welding-fabrication.njk`)
+- [ ] On-site / mobile welding? How far?
+- [ ] Standalone fabrication jobs (not tied to a building)?
+- [ ] Repair work (equipment, trailers, gates)?
+- [ ] Materials: mild steel only, or aluminum and stainless?
+- [ ] Finished pieces picked up, delivered or installed?
+
+**All three service pages** (`src/_includes/partials/areas-band.njk`)
+- [ ] Which towns he travels to; are Coeur d'Alene, Post Falls and Hayden worth it?
+
+**Not built:** `/barndominiums/` waits on whether he builds barndominiums or shop houses.
+
 ## Reviews and proof
 - [ ] Which past customers can he ask for Google reviews and project photos?
 

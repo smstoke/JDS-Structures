@@ -1,0 +1,5 @@
+{#- expects `p` (a projects.json entry). Shows the town only when it is confirmed. -#}
+<a class="project" href="/portfolio/">
+  <img src="/assets/img/projects/{{ p.file }}.webp" alt="{{ p.alt }}{% if p.town %}, {{ p.town }}{% endif %}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy">
+  <span class="tag">{% if p.cat == "weld" %}Welding{% elif "lean-to" in p.tags %}Lean-to{% else %}Post frame{% endif %}{% if p.town %} &middot; {{ p.town }}{% endif %}</span><span class="title">{{ p.title }}</span>
+</a>

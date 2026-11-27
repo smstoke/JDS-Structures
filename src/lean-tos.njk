@@ -1,0 +1,123 @@
+---
+layout: layouts/base.njk
+title: "Lean-To Builder for Shops & Pole Barns | JDS Structures"
+description: "Continuous-roof and drop-down lean-tos for post frame shops and pole barns in North Idaho. Covered parking for RVs, trailers and equipment. Free quotes."
+permalink: /lean-tos/
+navSection: buildings
+heroImage: /assets/img/projects/shop-cedar-lean-to.webp
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Pole barns & post frame shops", url: "/pole-barns-post-frame-shops/" }
+  - { name: "Lean-tos", url: "/lean-tos/" }
+service:
+  name: "Lean-tos for shops and pole barns"
+  type: "Lean-to construction"
+---
+<section class="page-hero">
+  <div class="wrap">
+    {% include "partials/breadcrumb.njk" %}
+    <p class="eyebrow">Lean-tos</p>
+    <h1 class="display">Lean-tos <span class="outline">for</span> shops &amp; pole barns</h1>
+    <p>A lean-to adds covered space along the side of your building for an RV, trailers, equipment or firewood, without putting up a second building. JDS builds them as part of a new post frame shop, in two roof styles and any length and width you need.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/contact/#quote">Quote a lean-to <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-ghost" href="/pole-barns-post-frame-shops/">Post frame shops</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="photo"><img src="/assets/img/projects/shop-cedar-lean-to.webp" alt="Post frame shop with a long timber-post lean-to along the side" width="1200" height="776" fetchpriority="high"></div>
+    <div class="prose">
+      <p class="eyebrow">Covered parking &amp; storage</p>
+      <h2 class="display h2">Pole barn lean-tos, <span class="outline">built</span> with the shop</h2>
+      <p>A lean-to is a roof that extends off the side wall of the main building, carried on its own row of posts. Most are left open on the outside so you can drive in and out, which makes them a natural fit for RV and boat parking, trailers, tractors and firewood.</p>
+      <p>Because the lean-to shares a wall and roof line with the shop, you get covered space without paying for a second building. You choose the length, width and roof style on the quote form along with the rest of the building.</p>
+      <p>{% confirm "whether JDS adds lean-tos to existing buildings, and whether lean-tos can be partly or fully enclosed" %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Two roof styles</p>
+        <h2 class="display h2">Continuous <span class="outline">or</span> drop down</h2>
+      </div>
+      <p class="lede">Both styles are on the quote form. The difference is where the lean-to roof meets the main building.</p>
+    </div>
+    <div class="compare">
+      <div>
+        <svg viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M10 92V42L46 16L126 73V92"/><path d="M82 42V92" stroke-dasharray="5 5" stroke-width="2.5"/><path d="M4 92H134" stroke-width="2"/></svg>
+        <span class="label">One roof line</span>
+        <h3 class="h3">Continuous roof</h3>
+        <p>The roof runs straight down from the main building's peak over the lean-to at the same slope, so the building reads as one long roofline. The outside wall of the lean-to ends up lower, since the roof keeps dropping as it extends.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 140 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" aria-hidden="true"><path d="M10 92V42L46 16L82 42V92"/><path d="M82 54L126 76V92"/><path d="M4 92H134" stroke-width="2"/></svg>
+        <span class="label">Stepped roof</span>
+        <h3 class="h3">Drop down</h3>
+        <p>The lean-to roof starts lower on the side wall, below the main eave, and steps down from there. The main building keeps its full eave line and the lean-to reads as a separate roof.</p>
+      </div>
+    </div>
+    <p style="margin-top:24px;color:var(--muted)">{% confirm "which style he recommends for tall RV clearance, and the typical lean-to widths he builds" %}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Recent lean-tos</p>
+        <h2 class="display h2">Shops <span class="outline">with</span> lean-tos</h2>
+      </div>
+      <p><a class="btn btn-dark" href="/portfolio/">View the portfolio <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+    </div>
+    <div class="projects" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      {%- for p in projects | withTag("lean-to") %}
+      {% include "partials/project-card.njk" %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "partials/areas-band.njk" %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Questions</p>
+        <h2 class="display h2">Lean-to <span class="outline">FAQ</span></h2>
+      </div>
+      <p class="lede">Planning the whole building? Start with <a href="/pole-barns-post-frame-shops/" style="color:var(--brass-ink);font-weight:600">post frame shops</a>.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>What's the difference between a continuous-roof and a drop-down lean-to?</summary>
+        <div class="answer"><p>A continuous-roof lean-to carries the main roof's slope straight down over the lean-to. A drop-down lean-to starts lower on the side wall and steps down, leaving the main eave line intact.</p></div>
+      </details>
+      <details>
+        <summary>How big can a lean-to be?</summary>
+        <div class="answer"><p>You set the length and width on the quote form, so it's sized to what you're parking or storing. {% confirm "practical maximum lean-to width, and common sizes" %}</p></div>
+      </details>
+      <details>
+        <summary>Can I put a lean-to on more than one side?</summary>
+        <div class="answer"><p>{% confirm "whether JDS builds lean-tos on both sides or the ends of a building" %}</p></div>
+      </details>
+      <details>
+        <summary>Does a lean-to get the same steel as the shop?</summary>
+        <div class="answer"><p>The standard shop comes with 29 gauge Galvalume metal roofing and siding in stock colors. {% confirm "that lean-to roofing matches the main building by default" %}</p></div>
+      </details>
+      <details>
+        <summary>What does a lean-to cost?</summary>
+        <div class="answer"><p>It's priced with the rest of the building, based on its size and style. <a href="/contact/#quote">Send the quote form</a> with your lean-to length and width for a free quote.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% set ctaText = "Get a free quote for your shop and lean-to" %}
+{% include "partials/cta-band.njk" %}

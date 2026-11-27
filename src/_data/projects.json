@@ -1,0 +1,15 @@
+[
+  { "file": "shop-cedar-lean-to", "w": 1200, "h": 776, "cat": "shop", "tags": ["shop", "lean-to"], "title": "Cedar-tone shop with lean-to", "alt": "Finished post frame shop with a timber-post lean-to and black wainscot", "town": null, "featured": true },
+  { "file": "shop-white-lean-to", "w": 620, "h": 476, "cat": "shop", "tags": ["shop", "lean-to"], "title": "White shop with lean-to", "alt": "White steel shop with a roll-up door and covered lean-to", "town": null },
+  { "file": "shop-charcoal", "w": 1066, "h": 930, "cat": "shop", "tags": ["shop"], "title": "Charcoal steel shop", "alt": "Charcoal steel-sided shop under construction with a scissor lift", "town": null },
+  { "file": "shop-winter-build", "w": 1200, "h": 796, "cat": "shop", "tags": ["shop"], "title": "Winter shop build", "alt": "Large post frame shop in house wrap during a winter build", "town": null, "featured": true },
+  { "file": "shop-red-open-bay", "w": 1044, "h": 892, "cat": "shop", "tags": ["shop"], "title": "Red open-bay barn", "alt": "Red steel pole barn with an open framed bay", "town": null },
+  { "file": "shop-double-bay", "w": 1200, "h": 667, "cat": "shop", "tags": ["shop"], "title": "Double-bay shop", "alt": "Sheathed double-bay shop with an overhang", "town": null },
+  { "file": "shop-tan-framing", "w": 1082, "h": 746, "cat": "shop", "tags": ["shop"], "title": "Tan shop, framing stage", "alt": "Tan steel shop with exposed gable-end framing and trusses", "town": null },
+  { "file": "pole-barn-framing", "w": 1200, "h": 734, "cat": "shop", "tags": ["shop"], "title": "Open pole barn framing", "alt": "Open pole barn frame with trusses set, tractor in front", "town": null },
+  { "file": "shop-container-cover", "w": 1200, "h": 761, "cat": "shop", "tags": ["shop"], "title": "Container cover roof", "alt": "Truss roof built over two green shipping containers", "town": null },
+  { "file": "weld-table-x-base", "w": 1200, "h": 900, "cat": "weld", "tags": ["weld"], "title": "Steel X-base table", "alt": "Wood slab table on a custom steel X base", "town": null },
+  { "file": "weld-fixture-table", "w": 1200, "h": 900, "cat": "weld", "tags": ["weld"], "title": "Welding fixture table", "alt": "Steel welding fixture table with a grid top", "town": null },
+  { "file": "weld-steel-fab", "w": 1200, "h": 1600, "cat": "weld", "tags": ["weld"], "title": "Tube steel fabrication", "alt": "Square tube steel frame being fabricated in the shop", "town": null },
+  { "file": "porch-railing", "w": 1200, "h": 900, "cat": "weld", "tags": ["weld"], "title": "Porch railing install", "alt": "Metal porch railing being installed on a cedar cabin deck", "town": null }
+]

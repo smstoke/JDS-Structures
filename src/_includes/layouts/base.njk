@@ -47,6 +47,18 @@
   ]
 }</script>
 {%- endif %}
+{%- if service %}
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": {{ service.name | dump | safe }},
+  "serviceType": {{ service.type | dump | safe }},
+  "description": {{ description | dump | safe }},
+  "url": "{{ canonical }}",
+  "provider": { "@id": "{{ site.url }}/#business" },
+  "areaServed": {{ (service.areaServed or business.areaServed) | dump | safe }}
+}</script>
+{%- endif %}
 {%- if pageSchema %}
 <script type="application/ld+json">{{ pageSchema | dump | safe }}</script>
 {%- endif %}

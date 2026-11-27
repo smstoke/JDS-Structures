@@ -1,7 +1,9 @@
 {%- set nav = [
-  { "label": "Home", "url": "/" },
-  { "label": "Portfolio", "url": "/portfolio/" },
-  { "label": "Contact", "url": "/contact/" }
+  { "label": "Home", "url": "/", "section": "home" },
+  { "label": "Buildings", "url": "/pole-barns-post-frame-shops/", "section": "buildings" },
+  { "label": "Welding", "url": "/welding-fabrication/", "section": "welding" },
+  { "label": "Portfolio", "url": "/portfolio/", "section": "portfolio" },
+  { "label": "Contact", "url": "/contact/", "section": "contact" }
 ] %}
 <header class="site-header{% if not transparentHeader %} solid{% endif %}">
   <div class="wrap">
@@ -9,7 +11,7 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main">
       {%- for item in nav %}
-      <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% elif navSection == item.section %} class="is-section"{% endif %}>{{ item.label }}</a>
       {%- endfor %}
       <a class="btn" href="/contact/#quote">Get a quote <span class="arrow" aria-hidden="true">&rarr;</span></a>
     </nav>

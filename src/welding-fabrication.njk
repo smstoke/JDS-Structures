@@ -1,0 +1,151 @@
+---
+layout: layouts/base.njk
+title: "Welding & Fabrication in Priest River, ID | JDS Structures"
+description: "Custom welding and metal fabrication in Priest River, Idaho: steel table bases, fixture tables, tube steel frames and railings. Free quotes from JDS."
+permalink: /welding-fabrication/
+navSection: welding
+heroImage: /assets/img/projects/weld-fixture-table.webp
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Welding & fabrication", url: "/welding-fabrication/" }
+service:
+  name: "Welding and metal fabrication"
+  type: "Welding and metal fabrication"
+---
+<section class="page-hero">
+  <div class="wrap">
+    {% include "partials/breadcrumb.njk" %}
+    <p class="eyebrow">Welding shop</p>
+    <h1 class="display">Welding <span class="outline">&amp;</span> fabrication in Priest River</h1>
+    <p>Alongside post frame buildings, JDS Structures runs a welding and fabrication shop in Priest River. We build custom steel pieces to your measurements, from furniture bases and fixture tables to frames and railings.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/contact/#quote">Quote a welding job <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-ghost" href="/portfolio/">See steel work</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="photo"><img src="/assets/img/projects/weld-fixture-table.webp" alt="Steel welding fixture table with a grid top in the JDS shop" width="1200" height="900" fetchpriority="high"></div>
+    <div class="prose">
+      <p class="eyebrow">Custom welding</p>
+      <h2 class="display h2">Steel, <span class="outline">built</span> to fit</h2>
+      <p>Custom fabrication means you aren't stuck with whatever size a store carries. Bring a sketch, a photo or a set of measurements and we'll work out the steel, the joints and the finish.</p>
+      <p>Because the same crew builds post frame shops, welding work for your building, like brackets, frames and railings, can be handled in-house instead of with another contractor.</p>
+      <p>{% confirm "whether JDS does on-site or mobile welding and repair, or shop work only; and whether he takes outside fabrication jobs unrelated to a building" %}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What we make</p>
+        <h2 class="display h2">Recent <span class="outline">steel</span> work</h2>
+      </div>
+      <p class="lede">Every one of these is from the shop's own work.</p>
+    </div>
+    <div class="options">
+      <div class="option">
+        <h3 class="h3">Table bases</h3>
+        <p>Steel bases for slab and dining tables, like the X-base below, sized to the top.</p>
+      </div>
+      <div class="option">
+        <h3 class="h3">Fixture &amp; welding tables</h3>
+        <p>Heavy steel work tables with grid tops for clamping and layout.</p>
+      </div>
+      <div class="option">
+        <h3 class="h3">Tube steel frames</h3>
+        <p>Square tube frames fabricated in the shop for structures, carts and equipment.</p>
+      </div>
+      <div class="option">
+        <h3 class="h3">Railings</h3>
+        <p>Metal railings for porches and decks.</p>
+      </div>
+      <div class="option">
+        <h3 class="h3">Building steel</h3>
+        <p>Welding work that goes with a <a href="/pole-barns-post-frame-shops/">post frame shop</a>, handled by the same crew.</p>
+      </div>
+      <div class="option">
+        <h3 class="h3">Repairs</h3>
+        <p>{% confirm "whether JDS takes repair work (equipment, trailers, gates), and if so what kinds" %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">From the shop</p>
+        <h2 class="display h2">Welding <span class="outline">projects</span></h2>
+      </div>
+      <p><a class="btn btn-dark" href="/portfolio/">View the portfolio <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+    </div>
+    <div class="projects" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      {%- for p in projects | withTag("weld") %}
+      {% include "partials/project-card.njk" %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section on-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2 class="display h2">Start <span class="outline">a</span> welding job</h2>
+      </div>
+      <p class="lede">Pick "Welding" on the quote form and describe the piece in the notes: what it's for, rough dimensions, and any photos or sketches you can send by email.</p>
+    </div>
+    <ol class="steps">
+      <li><h3 class="h3">Describe it</h3><p>Choose Welding on the quote form and tell us what you need.</p></li>
+      <li><h3 class="h3">Measure &amp; price</h3><p>We confirm dimensions and materials, then send a price.</p></li>
+      <li><h3 class="h3">Fabricate</h3><p>The piece is cut, welded and finished in the shop.</p></li>
+      <li><h3 class="h3">Pick up or install</h3><p>{% confirm "whether pieces are picked up, delivered or installed" %}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Questions</p>
+        <h2 class="display h2">Welding <span class="outline">FAQ</span></h2>
+      </div>
+      <p class="lede">Or call <a href="tel:{{ site.phoneE164 }}" style="color:var(--brass-ink);font-weight:600">{{ site.phone }}</a> to talk it through.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Do you do mobile or on-site welding?</summary>
+        <div class="answer"><p>{% confirm "on-site / mobile welding: yes or no, and how far" %}</p></div>
+      </details>
+      <details>
+        <summary>Can you build a custom table base?</summary>
+        <div class="answer"><p>Yes. We've built steel table bases like the X-base in our <a href="/portfolio/">portfolio</a>. Send the size of your top and the style you want.</p></div>
+      </details>
+      <details>
+        <summary>What metals do you work with?</summary>
+        <div class="answer"><p>{% confirm "materials: mild steel only, or also aluminum and stainless" %}</p></div>
+      </details>
+      <details>
+        <summary>Do I need a building project to hire you for welding?</summary>
+        <div class="answer"><p>{% confirm "whether JDS takes standalone welding and fabrication jobs" %}</p></div>
+      </details>
+      <details>
+        <summary>How do I get a welding quote?</summary>
+        <div class="answer"><p>Use the <a href="/contact/#quote">quote form</a>, choose "Welding", and describe the job in the notes. You can also call {{ site.phone }}.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% include "partials/areas-band.njk" %}
+
+{% set ctaText = "Get a free quote for your welding job" %}
+{% include "partials/cta-band.njk" %}
