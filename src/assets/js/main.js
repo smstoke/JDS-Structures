@@ -87,3 +87,14 @@ document.addEventListener('click', function (e) {
   document.querySelectorAll('input[name="Project type"]').forEach(function (r) { r.addEventListener('change', sync); });
   sync();
 })();
+
+// Prefill "Build site location" from ?town= (links from the service-area pages)
+(function () {
+  var field = document.getElementById('site');
+  if (!field || field.value) return;
+  var town;
+  try { town = new URLSearchParams(location.search).get('town'); } catch (e) { return; }
+  if (!town) return;
+  town = town.replace(/[^\w\s.,'-]/g, '').trim().slice(0, 60);
+  if (town) field.value = town + ', ID';
+})();

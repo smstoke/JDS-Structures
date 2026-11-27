@@ -1,10 +1,7 @@
 <footer class="site-footer">
   <div class="wrap">
+    <a class="footer-logo" href="/"><img src="/assets/img/logo.png" alt="{{ site.name }}, pole barns and welding" width="640" height="393" loading="lazy"></a>
     <div class="footer-grid">
-      <div>
-        <img src="/assets/img/logo.png" alt="{{ site.name }}" width="640" height="393" loading="lazy">
-        <p>Post frame shops, pole barns, lean-tos and welding across Bonner and Kootenai counties in North Idaho. Based in Priest River.</p>
-      </div>
       <div>
         <h2 class="footer-h">Get in touch</h2>
         <ul>
@@ -22,8 +19,17 @@
         </ul>
       </div>
       <div>
+        <h2 class="footer-h">Areas we serve</h2>
+        <ul>
+          {%- for county in areas.counties %}{% for town in county.towns %}
+          <li><a href="{{ town.page or ('/service-areas/#' + town.slug) }}">{{ town.name }}</a></li>
+          {%- endfor %}{% endfor %}
+        </ul>
+      </div>
+      <div>
         <h2 class="footer-h">Explore</h2>
         <ul>
+          <li><a href="/service-areas/">Service areas</a></li>
           <li><a href="/portfolio/">Portfolio</a></li>
           <li><a href="/contact/">Contact</a></li>
           <li><a href="/contact/#quote">Request a quote</a></li>

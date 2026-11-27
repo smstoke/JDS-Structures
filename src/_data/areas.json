@@ -1,0 +1,25 @@
+{
+  "_note": "Towns from the SEO plan's first wave. Set `page` to the town page URL once it exists (needs a confirmed project there). Coeur d'Alene, Post Falls, Hayden and Clark Fork wait on Josh's answer about travel.",
+  "counties": [
+    {
+      "name": "Bonner County",
+      "slug": "bonner-county",
+      "office": { "name": "Bonner County Planning", "url": "https://www.bonnercountyid.gov/departments/planning" },
+      "towns": [
+        { "name": "Priest River", "slug": "priest-river", "nearby": ["Oldtown", "Laclede", "Priest Lake"], "page": null },
+        { "name": "Sandpoint", "slug": "sandpoint", "nearby": ["Ponderay", "Kootenai", "Dover"], "page": null },
+        { "name": "Sagle", "slug": "sagle", "nearby": ["Cocolalla", "Careywood"], "page": null },
+        { "name": "Blanchard", "slug": "blanchard", "nearby": [], "page": null }
+      ]
+    },
+    {
+      "name": "Kootenai County",
+      "slug": "kootenai-county",
+      "office": { "name": "Kootenai County Community Development", "url": "https://www.kcgov.us/219/Community-Development" },
+      "towns": [
+        { "name": "Spirit Lake", "slug": "spirit-lake", "nearby": ["Athol", "Twin Lakes"], "page": null },
+        { "name": "Rathdrum", "slug": "rathdrum", "nearby": ["Hauser"], "page": null }
+      ]
+    }
+  ]
+}

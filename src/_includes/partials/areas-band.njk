@@ -6,13 +6,14 @@
         <h2 class="display h2">North Idaho, <span class="outline">from</span> Priest River</h2>
       </div>
       <div class="prose">
-        <p class="lede">JDS Structures is based in Priest River and builds across Bonner and Kootenai counties. Put your build site in the quote form and we'll let you know if it's in range.</p>
-        <p>{% confirm "which towns JDS travels to, and whether Coeur d'Alene, Post Falls and Hayden are worth the drive. Town pages link here in Phase 3." %}</p>
+        <p class="lede">JDS Structures builds across Bonner and Kootenai counties. Put your build site in the quote form and we'll let you know if it's in range.</p>
+        <p><a href="/service-areas/">See the full service area <span aria-hidden="true">&rarr;</span></a></p>
       </div>
     </div>
-    <ul class="areas" aria-label="Counties served">
-      <li>Bonner County</li>
-      <li>Kootenai County</li>
+    <ul class="areas" aria-label="Towns served">
+      {%- for county in areas.counties %}{% for town in county.towns %}
+      <li><a href="{{ town.page or ('/service-areas/#' + town.slug) }}">{{ town.name }}</a></li>
+      {%- endfor %}{% endfor %}
     </ul>
   </div>
 </section>

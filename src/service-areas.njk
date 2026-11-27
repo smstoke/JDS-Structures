@@ -1,0 +1,117 @@
+---
+layout: layouts/base.njk
+title: "Service Area: Bonner & Kootenai Counties | JDS Structures"
+description: "JDS Structures builds pole barns, post frame shops and lean-tos across Bonner and Kootenai counties in North Idaho, from our base in Priest River."
+permalink: /service-areas/
+navSection: areas
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Service areas", url: "/service-areas/" }
+service:
+  name: "Pole barns, post frame shops and welding in North Idaho"
+  type: "Post frame building construction"
+  areaServed:
+    - { "@type": "AdministrativeArea", "name": "Bonner County, Idaho" }
+    - { "@type": "AdministrativeArea", "name": "Kootenai County, Idaho" }
+    - { "@type": "City", "name": "Priest River, Idaho" }
+    - { "@type": "City", "name": "Sandpoint, Idaho" }
+    - { "@type": "City", "name": "Sagle, Idaho" }
+    - { "@type": "City", "name": "Blanchard, Idaho" }
+    - { "@type": "City", "name": "Spirit Lake, Idaho" }
+    - { "@type": "City", "name": "Rathdrum, Idaho" }
+---
+<section class="page-hero">
+  <div class="wrap">
+    {% include "partials/breadcrumb.njk" %}
+    <p class="eyebrow">Service areas</p>
+    <h1 class="display">North Idaho <span class="outline">service</span> area</h1>
+    <p>JDS Structures is based in Priest River and builds post frame shops, pole barns and lean-tos across Bonner and Kootenai counties. Find your town below, or put your build site in the quote form and we'll tell you if it's in range.</p>
+    <div class="hero-actions">
+      <a class="btn" href="/contact/#quote">Get a free quote <span class="arrow" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Where we build</p>
+        <h2 class="display h2">Two counties, <span class="outline">one</span> crew</h2>
+      </div>
+      <div class="prose">
+        <p class="lede">Most shops get built on acreage outside town limits, so the list below names each town along with the communities around it. If you don't see yours, ask anyway.</p>
+        <p>{% confirm "which towns JDS travels to, and whether Coeur d'Alene, Post Falls, Hayden and Clark Fork belong on this list" %}</p>
+      </div>
+    </div>
+
+    {%- for county in areas.counties %}
+    <div class="county" id="{{ county.slug }}">
+      <div class="county-head">
+        <h2 class="display h3" style="font-size:2rem">{{ county.name }}</h2>
+        <a href="{{ county.office.url }}" rel="noopener" target="_blank">{{ county.office.name }} <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="towns">
+        {%- for town in county.towns %}
+        <article class="town" id="{{ town.slug }}">
+          <h3 class="h3">{{ town.name }}</h3>
+          <p>{% if town.nearby.length %}Including {{ town.nearby | join(", ") }}.{% else %}{{ town.name }} and the surrounding area.{% endif %}</p>
+          {%- if town.page %}<a class="town-link" href="{{ town.page }}">Pole barns in {{ town.name }} &rarr;</a>{% endif %}
+          <a class="town-link" href="/contact/?town={{ town.name | urlencode }}#quote">Get a quote in {{ town.name }} &rarr;</a>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section paper">
+  <div class="wrap split">
+    <div class="photo"><img src="/assets/img/projects/shop-winter-build.webp" alt="Large post frame shop in house wrap during a winter build" width="1200" height="796" loading="lazy"></div>
+    <div class="prose">
+      <p class="eyebrow">Before you build</p>
+      <h2 class="display h2">Permits <span class="outline">&amp;</span> planning</h2>
+      <p>Building permits and setbacks for unincorporated property are handled by the county. If your site is inside city limits, check with the city too.</p>
+      <ul>
+        {%- for county in areas.counties %}
+        <li><a href="{{ county.office.url }}" rel="noopener" target="_blank">{{ county.office.name }}</a> for property in {{ county.name }}</li>
+        {%- endfor %}
+      </ul>
+      <p>{% confirm "whether JDS pulls the permit or the owner does" %}</p>
+      <p>Ready to plan the building itself? See <a href="/pole-barns-post-frame-shops/">post frame shops</a>, <a href="/lean-tos/">lean-tos</a> and <a href="/welding-fabrication/">welding</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Questions</p>
+        <h2 class="display h2">Service area <span class="outline">FAQ</span></h2>
+      </div>
+      <p class="lede">Or call <a href="tel:{{ site.phoneE164 }}" style="color:var(--brass-ink);font-weight:600">{{ site.phone }}</a>.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Where is JDS Structures based?</summary>
+        <div class="answer"><p>In Priest River, Idaho, in Bonner County.</p></div>
+      </details>
+      <details>
+        <summary>My town isn't listed. Will you build there?</summary>
+        <div class="answer"><p>Possibly. Send the <a href="/contact/#quote">quote form</a> with your build site location and we'll let you know. {% confirm "how far JDS travels for a build" %}</p></div>
+      </details>
+      <details>
+        <summary>Do you build in Coeur d'Alene, Post Falls or Hayden?</summary>
+        <div class="answer"><p>{% confirm "yes or no for Coeur d'Alene, Post Falls and Hayden, and any minimum size for longer drives" %}</p></div>
+      </details>
+      <details>
+        <summary>Who do I call about a building permit?</summary>
+        <div class="answer"><p>For property outside city limits, <a href="https://www.bonnercountyid.gov/departments/planning" rel="noopener" target="_blank">Bonner County Planning</a> or <a href="https://www.kcgov.us/219/Community-Development" rel="noopener" target="_blank">Kootenai County Community Development</a>, depending on your county. Inside city limits, check with the city as well.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+{% include "partials/cta-band.njk" %}

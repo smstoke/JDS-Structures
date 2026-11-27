@@ -61,6 +61,16 @@ Answer these, then replace the `{% confirm %}` tag in the page file with real co
 **All three service pages** (`src/_includes/partials/areas-band.njk`)
 - [ ] Which towns he travels to; are Coeur d'Alene, Post Falls and Hayden worth it?
 
+**Home page** (`src/index.njk`)
+- [ ] The full list of fabrication work he does, for the Welding & fabrication card. "Repairs" was removed until confirmed.
+
+**/service-areas/** (`src/service-areas.njk`, towns in `src/_data/areas.json`)
+- [ ] Which towns he travels to. The hub lists the plan's first-wave towns: Priest River, Sandpoint, Sagle, Blanchard (Bonner) and Spirit Lake, Rathdrum (Kootenai)
+- [ ] Coeur d'Alene, Post Falls, Hayden, Clark Fork: build there or not? Any minimum size for longer drives?
+- [ ] Who pulls the permit, JDS or the owner?
+
+**Town pages (Phase 3, not built):** each one needs at least one confirmed project in or near that town (fill in the portfolio table above). When one is ready, set its `page` in `src/_data/areas.json` and the hub, footer and areas band link to it automatically.
+
 **Not built:** `/barndominiums/` waits on whether he builds barndominiums or shop houses.
 
 ## Reviews and proof
