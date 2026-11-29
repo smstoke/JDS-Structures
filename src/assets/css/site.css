@@ -365,3 +365,7 @@ a.project .tag { display: block; margin-top: 18px; }
   .gallery .project img,
   .gallery .project.wide img { aspect-ratio: auto; width: 100%; height: calc((100cqw - 40px) / 3 * .75); object-fit: cover; }
 }
+
+/* a section head whose right side is just a button: pin it right, bottom-aligned with the heading */
+.section-head > p:has(> .btn:only-child) { margin: 0; justify-self: end; }
+@media (max-width: 820px) { .section-head > p:has(> .btn:only-child) { justify-self: start; } }
