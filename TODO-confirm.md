@@ -5,6 +5,7 @@ Nothing on this list is published as fact. Each item says where it shows up once
 ## Business details
 - [ ] **Primary domain: jdsstructures.us or jdsstructures.net?** Does he own both? The site currently uses `.us` (`src/_data/site.json` → `url`). Once settled, turn on the domain redirect in `src/.htaccess` (section 2) and use the same domain on Google Business Profile and every listing.
 - [ ] **Email domain.** josh@jdsstructures.net stays only if that is where his mail actually works.
+- [ ] **Is Josh moving from Priest River? Where to, and when?** The site no longer markets him as "based in Priest River"; it leads with Bonner and Kootenai counties instead. The business address still shows in the footer, the contact card and the Google business data, all from `src/_data/site.json` (`locality`, `street`, `postalCode`), so a move is a one-line change there. Also update Google Business Profile and every listing the same day.
 - [ ] **Street address public or not?** The old site showed "28 Happy's Ln, Priest River, ID", so the new site still does (`showStreet: true` in `site.json`). Set it to `false` to show only "Priest River, ID". The street address is left out of the schema until confirmed.
 - [ ] **Business hours** for the schema `openingHours` (left out for now).
 - [ ] **Google Business Profile URL and Facebook page** for schema `sameAs` (left out for now). Who has the logins?

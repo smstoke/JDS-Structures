@@ -6,6 +6,11 @@ module.exports = function (eleventyConfig) {
   // Absolute URL helper for canonicals, Open Graph and schema
   eleventyConfig.addFilter("absUrl", (path, base) => new URL(path, base).href);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
+  // "A, B, C and D" from every town in areas.json
+  eleventyConfig.addFilter("townList", (areas) => {
+    const names = areas.counties.flatMap((c) => c.towns.map((t) => t.name));
+    return names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names.at(-1) : names.join("");
+  });
   eleventyConfig.addFilter("withTag", (list, tag) => list.filter((p) => p.tags.includes(tag)));
 
   // {% confirm "what to ask" %}: a visible placeholder for any fact Josh hasn't confirmed.
