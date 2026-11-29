@@ -36,7 +36,7 @@
     var el = list[current];
     img.src = el.querySelector('img').src;
     img.alt = el.querySelector('img').alt;
-    cap.textContent = el.querySelector('.title').textContent;
+    cap.textContent = '';
   }
   function open(el) { show(visible().indexOf(el)); box.hidden = false; box.querySelector('.close').focus(); document.body.style.overflow = 'hidden'; }
   function close() { box.hidden = true; document.body.style.overflow = ''; if (visible()[current]) visible()[current].focus(); }

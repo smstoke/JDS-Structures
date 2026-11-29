@@ -26,7 +26,7 @@ breadcrumbs:
         {%- for p in projects %}
         <button class="project{% if p.featured %} wide{% endif %}" type="button" data-cat="{{ p.cat }}">
           <span class="frame"><img src="/assets/img/projects/{{ p.file }}.webp" alt="{{ p.alt }}{% if p.town %}, {{ p.town }}{% endif %}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy"></span>
-          <span class="tag">{% if p.cat == "weld" %}Welding{% else %}Post frame{% endif %}{% if p.town %} &middot; {{ p.town }}{% endif %}</span><span class="title">{{ p.title }}</span>
+          <span class="tag">{% if p.cat == "weld" %}Welding{% else %}Post frame{% endif %}{% if p.town %} &middot; {{ p.town }}{% endif %}</span>
         </button>
         {%- endfor %}
       </div>
@@ -36,7 +36,7 @@ breadcrumbs:
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Project photo">
     <button class="close" type="button" aria-label="Close">&times;</button>
     <button class="prev" type="button" aria-label="Previous photo">&larr;</button>
-    <figure style="margin:0"><img src="" alt=""><p></p></figure>
+    <figure style="margin:0"><img src="" alt=""><p hidden></p></figure>
     <button class="next" type="button" aria-label="Next photo">&rarr;</button>
   </div>
 
